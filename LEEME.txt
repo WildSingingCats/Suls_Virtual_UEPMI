@@ -1,4 +1,5 @@
-INSTRUCCIONES DE INSTALACIÓN RÁPIDA (XAMPP / WAMP / LARAGON)
+
+NSTRUCCIONES DE INSTALACIÓN RÁPIDA (XAMPP / WAMP / LARAGON)
 ============================================================
 1. Extrae la carpeta 'aula_virtual' directamente dentro de:
    C:\xampp\htdocs\aula_virtual\
